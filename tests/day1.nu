@@ -13,19 +13,23 @@ const smallInput = "L68
   L82"
 
 export def "test part1" [] {
-  [
-    [input expected];
-    [$smallInput 3]
-    [(open ./resources/day1.txt) 995]
-  ]
+  {
+    tests: [
+      [input expected];
+      [$smallInput 3]
+      [(open ./resources/day1.txt) 995]
+    ]
+  }
   | test part { part1 }
 }
 
 export def "test part2" [] {
-  [
-    [input expected];
-    [$smallInput 6]
-    [(open ./resources/day1.txt) 5847]
-  ]
+  {
+    tests: [
+      [input expected];
+      [$smallInput 6]
+      [(open ./resources/day1.txt) 5847]
+    ]
+  }
   | test part { part2 }
 }

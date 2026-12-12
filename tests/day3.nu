@@ -7,19 +7,23 @@ const smallInput = "987654321111111
 818181911112111"
 
 export def "test part1" [] {
-  [
-    [input expected];
-    [$smallInput 357]
-    [(open ./resources/day3.txt) 17343]
-  ]
+  {
+    tests: [
+      [input expected];
+      [$smallInput 357]
+      [(open ./resources/day3.txt) 17343]
+    ]
+  }
   | test part { part1 }
 }
 
 export def "test part2" [] {
-  [
-    [input expected];
-    [$smallInput 3121910778619]
-    [(open ./resources/day3.txt) 172664333119298]
-  ]
+  {
+    tests: [
+      [input expected];
+      [$smallInput 3121910778619]
+      [(open ./resources/day3.txt) 172664333119298]
+    ]
+  }
   | test part { part2 }
 }

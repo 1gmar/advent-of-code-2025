@@ -13,11 +13,13 @@ hhh: ccc fff iii
 iii: out"
 
 export def "test part1" [] {
-  [
-    [input expected];
-    [$smallInput 5]
-    [(open ./resources/day11.txt) 552]
-  ]
+  {
+    tests: [
+      [input expected];
+      [$smallInput 5]
+      [(open ./resources/day11.txt) 552]
+    ]
+  }
   | test part { part1 }
 }
 
@@ -36,10 +38,12 @@ ggg: out
 hhh: out"
 
 export def "test part2" [] {
-  [
-    [input expected];
-    [$smallInput2 2]
-    [(open ./resources/day11.txt) 307608674109300]
-  ]
+  {
+    tests: [
+      [input expected];
+      [$smallInput2 2]
+      [(open ./resources/day11.txt) 307608674109300]
+    ]
+  }
   | test part { part2 }
 }

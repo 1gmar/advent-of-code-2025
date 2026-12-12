@@ -11,20 +11,24 @@ const smallInput = "7,1
 7,3"
 
 export def "test part1" [] {
-  [
-    [input expected];
-    [$smallInput 50]
-    [(open ./resources/day9.txt) 4750176210]
-  ]
+  {
+    tests: [
+      [input expected];
+      [$smallInput 50]
+      [(open ./resources/day9.txt) 4750176210]
+    ]
+  }
   | test part { part1 }
 }
 
 # ignore
 export def "test part2" [] {
-  [
-    [input expected];
-    [$smallInput 24]
-    [(open ./resources/day9.txt) 1574684850]
-  ]
+  {
+    tests: [
+      [input expected];
+      [$smallInput 24]
+      [(open ./resources/day9.txt) 1574684850]
+    ]
+  }
   | test part { part2 }
 }
